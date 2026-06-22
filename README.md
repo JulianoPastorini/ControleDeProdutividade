@@ -24,8 +24,6 @@ O sistema foi projetado para ser:
 
 Além de ser uma ferramenta pessoal, este projeto também faz parte do meu portfólio.
 
-
-
 # ✨ Funcionalidades
 
 ## 📊 Dashboard
@@ -83,33 +81,6 @@ Além de ser uma ferramenta pessoal, este projeto também faz parte do meu portf
 
 ---
 
-## 🚀 Candidaturas
-
-- Registro de vagas
-- Histórico de candidaturas
-- Controle de status
-- Empresas acompanhadas
-- Agenda de entrevistas
-
-### Status
-
-- 🟡 Aguardando
-- 🔵 Entrevista
-- 🟢 Aprovado
-- 🔴 Rejeitado
-
----
-
-## 🔄 Revisões
-
-Sistema de repetição espaçada para revisão de conteúdos estudados.
-
-- Revisão diária
-- Revisão semanal
-- Revisão mensal
-
----
-
 # 🏗️ Arquitetura
 
 ```text
@@ -149,7 +120,3 @@ productivity-hub/
 - Git
 - GitHub
 - VS Code
-
----
-
-
