@@ -1,0 +1,19 @@
+# Dependências
+node_modules/
+
+# Banco
+database/database.db
+
+# Variáveis de ambiente
+.env
+
+# Logs
+logs/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
