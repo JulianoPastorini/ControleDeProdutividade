@@ -1,4 +1,4 @@
-# 🚀 Productivity Hub
+# 🚀 Controle de Produtividade
 
 > Sistema Full Stack de produtividade pessoal para gerenciamento de estudos, projetos, candidaturas, metas e desenvolvimento profissional.
 
@@ -13,12 +13,12 @@
 
 ## 📖 Sobre o Projeto
 
-O Productivity Hub é uma aplicação desenvolvida para centralizar a gestão da rotina de estudos, evolução profissional e projetos pessoais.
+Aplicação desenvolvida para centralizar a gestão da rotina de estudos, evolução profissional e projetos pessoais.
 
 O objetivo principal é criar uma plataforma única para acompanhar:
 
 * Estudos da Faculdade
-* Cursos da EBAC
+* Cursos Extras
 * Estudos de Inglês
 * Projetos de Portfólio
 * Candidaturas de Emprego
@@ -57,7 +57,7 @@ Além de ser uma ferramenta pessoal, o projeto faz parte do meu portfólio de de
 * Registro de atividades
 * Histórico de estudos
 
-#### Disciplinas
+#### Disciplinas de Exemplo
 
 * 🎨 UX Design
 * 🧠 Fundamentos Computacionais
@@ -183,39 +183,3 @@ controle-de-produtividade/
 * Sistema de estatísticas
 
 ---
-
-## 🚀 Roadmap
-
-### v0.1.0
-
-* CRUD de tarefas
-* SQLite
-* API Express
-
-### v0.2.0
-
-* Integração Frontend
-* Categorias
-* Dashboard funcional
-
-### v0.3.0
-
-* Sistema de metas
-* Indicadores de produtividade
-
-### v1.0.0
-
-* Sistema completo
-* Relatórios
-* Estatísticas avançadas
-* Exportação de dados
-
----
-
-## 👨‍💻 Autor
-
-Juliano Pastorini Amaral
-
-Estudante de Análise e Desenvolvimento de Sistemas para Internet
-
-Em transição de carreira para Desenvolvimento Full Stack e Análise de Dados.
