@@ -1,19 +1,35 @@
 # Dependências
 node_modules/
 
-# Banco
-database/database.db
+# Banco SQLite
+backend/database/database.db
 
 # Variáveis de ambiente
 .env
+.env.local
 
 # Logs
 logs/
 *.log
+npm-debug.log*
+
+# Cobertura de testes
+coverage/
+
+# Build
+dist/
+build/
+
+# Cache
+.cache/
 
 # Sistema
 .DS_Store
 Thumbs.db
 
-# VSCode
+# VS Code
 .vscode/
+
+# Arquivos temporários
+*.tmp
+*.temp

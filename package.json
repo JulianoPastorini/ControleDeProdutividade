@@ -1,0 +1,33 @@
+{
+  "name": "controle-de-produtividade",
+  "version": "1.0.0",
+  "description": "> Um sistema pessoal de produtividade desenvolvido para centralizar estudos, candidaturas, projetos, metas e evolução profissional em tecnologia.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JulianoPastorini/ControleDeProdutividade.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JulianoPastorini/ControleDeProdutividade/issues"
+  },
+  "homepage": "https://github.com/JulianoPastorini/ControleDeProdutividade#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

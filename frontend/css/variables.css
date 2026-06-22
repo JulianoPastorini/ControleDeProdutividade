@@ -1,0 +1,45 @@
+:root {
+
+    /* Cores Base */
+
+    --bg: #07111f;
+
+    --surface: #0f172a;
+
+    --card: #111827;
+
+    /* Bordas */
+
+    --border: #1e293b;
+
+    /* Texto */
+
+    --text: #f8fafc;
+
+    --text-secondary: #94a3b8;
+
+    /* Status */
+
+    --primary: #3b82f6;
+
+    --success: #22c55e;
+
+    --warning: #f59e0b;
+
+    --danger: #ef4444;
+
+    /* Espaçamentos */
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+
+    /* Bordas */
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+
+}

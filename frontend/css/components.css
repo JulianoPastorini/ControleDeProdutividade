@@ -1,0 +1,60 @@
+.metric {
+    margin-bottom: var(--spacing-md);
+}
+
+.metric span {
+    display: block;
+
+    color: var(--text-secondary);
+
+    font-size: 0.8rem;
+
+    margin-bottom: 4px;
+}
+
+.metric h3 {
+    font-size: 1.8rem;
+
+    color: var(--text);
+}
+
+.card {
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: var(--radius-md);
+
+    padding: var(--spacing-md);
+
+    transition: all .3s ease;
+}
+
+.card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--primary);
+
+    box-shadow: 0 10px 20px rgba(0,0,0,.25);
+
+}
+
+.btn {
+    border: none;
+
+    border-radius: var(--radius-sm);
+
+    padding: 10px 16px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.btn-primary {
+
+    background: var(--primary);
+
+    color: white;
+}
